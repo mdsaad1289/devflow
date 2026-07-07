@@ -1,0 +1,35 @@
+{
+  "name": "devflow-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.18.0",
+    "zustand": "^4.4.0",
+    "@tanstack/react-query": "^5.7.0",
+    "axios": "^1.5.0",
+    "zod": "^4.25.0",
+    "react-hook-form": "^7.49.0",
+    "tailwindcss": "^4.4.0",
+    "classnames": "^2.3.2",
+    "@shadcn/ui": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.6",
+    "vite": "^5.3.0",
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "postcss": "^8.5.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.50.0",
+    "prettier": "^2.9.0"
+  }
+}
